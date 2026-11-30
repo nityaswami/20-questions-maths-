@@ -4,7 +4,26 @@ with open("animal_tableff.csv") as f:
 print(len(rows), "animals")
 print(rows[0])
 
+fliers = []
 for r in rows:
     if r["Can fly?"] == "yes":
-        print(r["Animal"])
+        fliers.append(r)
+
+print(len(fliers))
+
+for r in fliers:
+    print(r["Animal"])
+
+withfur = []
+for x in rows:
+    if x["Has fur or hair?"] == "yes":
+        withfur.append(x)
+
+for x in withfur:
+    print(x["Animal"])
+
+print(len(withfur))
+
+
+
 
